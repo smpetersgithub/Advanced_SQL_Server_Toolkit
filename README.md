@@ -154,22 +154,6 @@ Production-ready SQL scripts and SSMS code snippets for complex database challen
 
 ---
 
-### 9. **WPF PowerShell Template**
-**Purpose**: Reusable template for building WPF applications with PowerShell
-
-Foundation for creating professional desktop utilities with modern graphical interfaces, tabbed navigation, and JSON-based configuration. Not a utility itself, but a template for building custom tools.
-
-**Key Features**:
-- WPF application framework with STA mode
-- Tabbed navigation and DataGrid integration
-- JSON configuration management
-- Modular XAML and PowerShell organization
-- Executable creation support
-
-**Use Cases**: Building custom database administration tools, deployment utilities, monitoring dashboards, configuration managers
-
----
-
 ## 📂 Repository Structure
 
 ```
