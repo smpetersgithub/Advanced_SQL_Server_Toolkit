@@ -31,19 +31,16 @@ The XTools directory contains shared utilities that are used across multiple com
 .\Copy-ReadmeFiles.ps1 -SourcePath "C:\MyProject" -DestinationPath "C:\MyProject\Docs"
 ```
 
-**Output Files (12 README files copied):**
+**Output Files (9 README files copied):**
 1. `00_Main_Toolkit_README.md` - Main toolkit README
 2. `Advanced_SQL_Code_Snippets_README.md`
 3. `BabelfishCompass_Utility_README.md`
 4. `Database_Normalization_Analysis_Utility_README.md`
 5. `Database_Object_Dependency_Utility_README.md`
 6. `DDL_Generator_Utility_README.md`
-7. `Execution_Plan_Analysis_Utility_README.md`
-8. `Query_Store_Analysis_Utility_README.md`
-9. `Query_Store_Analysis_Utility_AI_Prompt_backup_README.md`
-10. `System_Catalog_Extractor_Utility_README.md`
-11. `XTools_README.md` - This file
-12. `XTools_Convert_PNG_to_ICO_README.md`
+7. `System_Catalog_Extractor_Utility_README.md`
+8. `XTools_README.md` - This file
+9. `XTools_Convert_PNG_to_ICO_README.md`
 
 **Naming Convention:**
 - Main toolkit README → `00_Main_Toolkit_README.md`
